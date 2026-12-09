@@ -4,6 +4,8 @@
 
 ### Indie Windows & Android Developer
 
+Also known as **AbirBuilds**.
+
 I build small, fast, native apps that respect the user.
 
 No ads. No bloat. No telemetry.
@@ -64,6 +66,13 @@ A lightweight Windows dashboard for real monitor control over DDC/CI.
 [Download for Windows](https://github.com/abirhassanBD/MonitorDeck/releases/latest) · [Install guide](https://github.com/abirhassanBD/MonitorDeck/blob/main/INSTALL.md) · [Source](https://github.com/abirhassanBD/MonitorDeck)
 
 ![MonitorDeck dashboard](https://raw.githubusercontent.com/abirhassanBD/MonitorDeck/main/docs/screenshots/overview.png)
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-abirhassanBD-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abirhassanBD)
+[![Facebook](https://img.shields.io/badge/Facebook-abirhasan.gd-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/abirhasan.gd)
+[![Instagram](https://img.shields.io/badge/Instagram-abir__hasan__a-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/abir_hasan_a/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=8801618730126)
 
 ---
 

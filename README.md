@@ -1,10 +1,6 @@
 <!---->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abirstudio/abirstudio/main/avatar.png" width="150" alt="Abir Hasan - Abir Studio" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=700&lines=Hi!+I%27m+Abir+Studio+%F0%9F%91%8B;Indie+Windows+%26+Android+Developer;UI%2FUX+%26+Graphic+Designer" alt="Abir Studio - indie Windows and Android developer, UI/UX and graphic designer" />
 </p>
 
@@ -20,22 +16,9 @@
 
 ## `01 // ABOUT`
 
-```console
-┌──(abir㉿studio)-[~]
-└─$ whoami
-Abir Hasan  ·  abirstudio
-
-┌──(abir㉿studio)-[~]
-└─$ cat stack
-build  : Windows apps · C# + .NET 9 + WPF + Win32
-mobile : Android · Kotlin + Java
-design : UI/UX · graphic design · branding
-rule   : ship small, keep it fast, respect the user
-
-┌──(abir㉿studio)-[~]
-└─$ uptime
-status : MonitorDeck 1.0.0 · open source · MIT
-```
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abirstudio/abirstudio/main/about-terminal.svg" alt="Abir Hasan, also known as Abir Studio. Windows apps in C#, .NET 9, WPF and Win32. Android in Kotlin and Java. UI/UX, graphic design and branding. MonitorDeck 1.0.0, open source, MIT." width="100%" />
+</p>
 
 ---
 
@@ -125,7 +108,21 @@ Hardware monitor control for Windows, built with C# and WPF.
 
 ---
 
-## `06 // CONNECT`
+## `06 // CONTRIBUTIONS`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abirstudio/abirstudio/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abirstudio/abirstudio/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/abirstudio/abirstudio/output/snake.svg" alt="Snake animation eating Abir Studio's GitHub contribution graph" width="100%" />
+  </picture>
+</p>
+
+<p align="center"><sub><em>Every commit feeds the snake.</em></sub></p>
+
+---
+
+## `07 // CONNECT`
 
 <p>
   <a href="https://github.com/abirstudio"><img src="https://img.shields.io/badge/GitHub-abirstudio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>

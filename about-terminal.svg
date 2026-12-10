@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="Terminal card for Abir Hasan, also known as abirstudio. Windows apps with C#, .NET 9, WPF and Win32. Android with Kotlin and Java. UI/UX, graphic design and branding. MonitorDeck 1.0.0, open source, MIT.">
+  <defs>
+    <clipPath id="card">
+      <rect width="900" height="400" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="400" fill="#0D1117" />
+    <rect width="900" height="44" fill="#161B22" />
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="399" rx="13.5" fill="none" stroke="#30363D" />
+
+  <circle cx="24" cy="22" r="6" fill="#FF2E97" />
+  <circle cx="44" cy="22" r="6" fill="#B026FF" />
+  <circle cx="64" cy="22" r="6" fill="#00E5FF" />
+
+  <text x="450" y="27" text-anchor="middle" fill="#8B949E" font-family="'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13">abir㉿studio · zsh</text>
+
+  <g font-family="'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="17" xml:space="preserve">
+    <text x="32" y="80" fill="#00E5FF">┌──(abir㉿studio)-[~]</text>
+    <text x="32" y="104"><tspan fill="#FF2E97">└─$ </tspan><tspan fill="#E6EDF3">whoami</tspan></text>
+    <text x="32" y="128" fill="#C9D1D9">Abir Hasan  ·  abirstudio</text>
+
+    <text x="32" y="160" fill="#00E5FF">┌──(abir㉿studio)-[~]</text>
+    <text x="32" y="184"><tspan fill="#FF2E97">└─$ </tspan><tspan fill="#E6EDF3">cat stack</tspan></text>
+    <text x="32" y="208"><tspan fill="#B026FF">build</tspan><tspan fill="#8B949E">  : </tspan><tspan fill="#C9D1D9">Windows apps · C# + .NET 9 + WPF + Win32</tspan></text>
+    <text x="32" y="232"><tspan fill="#00E5FF">mobile</tspan><tspan fill="#8B949E"> : </tspan><tspan fill="#C9D1D9">Android · Kotlin + Java</tspan></text>
+    <text x="32" y="256"><tspan fill="#FF2E97">design</tspan><tspan fill="#8B949E"> : </tspan><tspan fill="#C9D1D9">UI/UX · graphic design · branding</tspan></text>
+    <text x="32" y="280"><tspan fill="#A855F7">rule</tspan><tspan fill="#8B949E">   : </tspan><tspan fill="#C9D1D9">ship small, keep it fast, respect the user</tspan></text>
+
+    <text x="32" y="312" fill="#00E5FF">┌──(abir㉿studio)-[~]</text>
+    <text x="32" y="336"><tspan fill="#FF2E97">└─$ </tspan><tspan fill="#E6EDF3">uptime</tspan></text>
+    <text x="32" y="360"><tspan fill="#A855F7">status</tspan><tspan fill="#8B949E"> : </tspan><tspan fill="#C9D1D9">MonitorDeck 1.0.0 · open source · MIT</tspan></text>
+  </g>
+</svg>

@@ -1,89 +1,143 @@
-<div align="center">
+<!---->
 
-# Abir Hasan
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=700&lines=Hi!+I%27m+Abir+Studio+%F0%9F%91%8B;Indie+Windows+%26+Android+Developer;UI%2FUX+%26+Graphic+Designer" alt="Abir Studio - indie Windows and Android developer, UI/UX and graphic designer" />
+</p>
 
-### Indie Windows & Android Developer · UI/UX & Graphic Designer
+<p align="center">
+  <a href="https://github.com/abirstudio?tab=followers"><img src="https://img.shields.io/github/followers/abirstudio?color=B026FF&label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=black" alt="GitHub followers" /></a>
+  <a href="https://github.com/abirstudio/MonitorDeck/releases/latest"><img src="https://img.shields.io/badge/MONITORDECK-1.0.0-00E5FF?style=for-the-badge&logo=windows11&logoColor=black" alt="MonitorDeck 1.0.0" /></a>
+  <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status: building" />
+</p>
 
-Also known as **Abir Studio**.
-
-I build small, fast, native apps that respect the user.
-
-No ads. No bloat. No telemetry.
-
-[![MonitorDeck](https://img.shields.io/badge/MonitorDeck-Download-7C6CF6?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/abirstudio/MonitorDeck/releases/latest)
-[![GitHub](https://img.shields.io/badge/GitHub-abirstudio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abirstudio)
-
-</div>
+> <em>Indie developer and designer. I build fast native Windows apps, Android tools, and clean interfaces. No ads. No bloat. No telemetry.</em>
 
 ---
 
-## About me
+## `01 // ABOUT`
 
-I am an independent developer and designer focused on **Windows**, **Android**, **UI/UX** and **graphic design**.
+```console
+┌──(abir㉿studio)-[~]
+└─$ whoami
+Abir Hasan  ·  abirstudio
 
-I like working close to the hardware: display protocols, system APIs, performance, and clean interfaces that feel native. Most of my projects start because I wanted a tool that did not exist yet. On the design side, I care about clear layout, strong typography and visuals that feel intentional.
+┌──(abir㉿studio)-[~]
+└─$ cat stack
+build  : Windows apps · C# + .NET 9 + WPF + Win32
+mobile : Android · Kotlin + Java
+design : UI/UX · graphic design · branding
+rule   : ship small, keep it fast, respect the user
 
-- Building **[MonitorDeck](https://github.com/abirstudio/MonitorDeck)** — hardware monitor control for Windows.
-- Interested in **Win32, DDC/CI, desktop UX, Android tooling and brand design**.
-- Open to UI/UX, graphic design and app projects.
-
-## Tech
-
-**Windows**
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-0C54C2?style=flat-square&logo=windows&logoColor=white)
-![Win32](https://img.shields.io/badge/Win32-0078D4?style=flat-square&logo=windows&logoColor=white)
-
-**Android**
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
-**Design**
-
-![UI/UX](https://img.shields.io/badge/UI%2FUX-7C6CF6?style=flat-square)
-![Graphic Design](https://img.shields.io/badge/Graphic_Design-E4405F?style=flat-square)
-![Branding](https://img.shields.io/badge/Branding-F59E0B?style=flat-square)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
-
-## Featured project
-
-### MonitorDeck
-
-A lightweight Windows dashboard for real monitor control over DDC/CI.
-
-- Hardware brightness, contrast, sharpness and volume
-- Display mode switching with a 15 second auto-revert
-- Full monitor details from EDID
-- Gaming preset with Undo, Windows Game Mode and VRR controls
-- Tray brightness slider and global hotkeys
-
-**Stack:** C# · .NET 9 · WPF · Win32 · DDC/CI
-
-[Download for Windows](https://github.com/abirstudio/MonitorDeck/releases/latest) · [Install guide](https://github.com/abirstudio/MonitorDeck/blob/main/INSTALL.md) · [Source](https://github.com/abirstudio/MonitorDeck)
-
-![MonitorDeck dashboard](https://raw.githubusercontent.com/abirstudio/MonitorDeck/main/docs/screenshots/overview.png)
-
-## Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-abirstudio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abirstudio)
-[![Facebook](https://img.shields.io/badge/Facebook-abirhasan.gd-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/abirhasan.gd)
-[![Instagram](https://img.shields.io/badge/Instagram-abir__hasan__a-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/abir_hasan_a/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=8801618730126)
+┌──(abir㉿studio)-[~]
+└─$ uptime
+status : MonitorDeck 1.0.0 · open source · MIT
+```
 
 ---
 
-<div align="center">
+## `02 // TECH_STACK`
 
-**Design. Code. Ship.**
+### `// WINDOWS_DESKTOP`
 
-</div>
+![C#](https://img.shields.io/badge/C%23-B026FF?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET 9](https://img.shields.io/badge/.NET%209-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-00E5FF?style=for-the-badge&logo=windows&logoColor=black)
+![Win32](https://img.shields.io/badge/Win32-FF2E97?style=for-the-badge&logo=windows&logoColor=black)
+![DDC/CI](https://img.shields.io/badge/DDC%2FCI-A855F7?style=for-the-badge&logo=windows&logoColor=white)
+
+### `// ANDROID`
+
+![Kotlin](https://img.shields.io/badge/Kotlin-B026FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-FF2E97?style=for-the-badge&logo=openjdk&logoColor=black)
+![Android](https://img.shields.io/badge/Android-00E5FF?style=for-the-badge&logo=android&logoColor=black)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-7C3AED?style=for-the-badge&logo=androidstudio&logoColor=white)
+
+### `// DESIGN`
+
+![UI/UX](https://img.shields.io/badge/UI%2FUX-B026FF?style=for-the-badge&logo=figma&logoColor=white)
+![Graphic Design](https://img.shields.io/badge/GRAPHIC%20DESIGN-FF2E97?style=for-the-badge&logo=adobephotoshop&logoColor=black)
+![Branding](https://img.shields.io/badge/BRANDING-00E5FF?style=for-the-badge&logo=statuspage&logoColor=black)
+
+### `// TOOLS_PLATFORMS`
+
+![Git](https://img.shields.io/badge/Git-FF2E97?style=for-the-badge&logo=git&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-00E5FF?style=for-the-badge&logo=githubactions&logoColor=black)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-B026FF?style=for-the-badge&logo=visualstudio&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-7C3AED?style=for-the-badge&logo=powershell&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-00E5FF?style=for-the-badge&logo=windows11&logoColor=black)
+
+---
+
+## `03 // FEATURED_PROJECTS`
+
+| # | Project | What it does | Stack | Links |
+| :-: | :--- | :--- | :---: | :---: |
+| 1 | **[MonitorDeck](https://github.com/abirstudio/MonitorDeck)** | Hardware monitor control for Windows: DDC/CI, EDID, gaming tools | C# · WPF · Win32 | [Repo](https://github.com/abirstudio/MonitorDeck) · [Download](https://github.com/abirstudio/MonitorDeck/releases/latest) |
+| 2 | **MonitorDeck winget** | Official winget manifest, in Microsoft review | YAML | [PR #501361](https://github.com/microsoft/winget-pkgs/pull/501361) |
+| 3 | **Abir Studio profile** | This README and the Abir Studio brand | Markdown · Design | [Repo](https://github.com/abirstudio/abirstudio) |
+
+---
+
+## `04 // CURRENTLY_BUILDING`
+
+<!-- WORKING_ON:START -->
+- **MonitorDeck 1.0.0** — shipped: per-user setup, portable build, MIT license.
+- **Winget package** — `AbirHasan.MonitorDeck` waiting for Microsoft review.
+- **Design work** — UI/UX, branding and graphic design projects.
+- **Android** — tooling and interface experiments.
+- **Open to** — collaboration, feedback, and design or app projects.
+<!-- WORKING_ON:END -->
+
+---
+
+## `05 // FEATURED_RELEASE`
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/abirstudio/MonitorDeck/main/docs/screenshots/overview.png" alt="MonitorDeck dashboard" width="100%" />
+</p>
+
+### MonitorDeck `v1.0.0`
+
+Hardware monitor control for Windows, built with C# and WPF.
+
+- DDC/CI brightness, contrast, sharpness and volume
+- Display modes with a 15 second auto-revert
+- Full EDID details: HDR, FreeSync range, audio
+- Gaming preset with Undo, VRR and Windows Game Mode
+- Tray brightness slider, global hotkeys, start with Windows
+
+<p>
+  <a href="https://github.com/abirstudio/MonitorDeck/releases/latest/download/MonitorDeckSetup.exe"><img src="https://img.shields.io/badge/DOWNLOAD-SETUP-B026FF?style=for-the-badge&logo=windows11&logoColor=white" alt="Download MonitorDeck setup" /></a>
+  <a href="https://github.com/abirstudio/MonitorDeck/releases/latest/download/MonitorDeck-win-x64.zip"><img src="https://img.shields.io/badge/DOWNLOAD-PORTABLE-00E5FF?style=for-the-badge&logo=windows11&logoColor=black" alt="Download portable zip" /></a>
+  <a href="https://github.com/abirstudio/MonitorDeck"><img src="https://img.shields.io/badge/SOURCE-GITHUB-FF2E97?style=for-the-badge&logo=github&logoColor=black" alt="MonitorDeck source" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/LICENSE-MIT-FF2E97?style=flat-square" alt="MIT license" />
+  <img src="https://img.shields.io/badge/WINDOWS-10%20%7C%2011-B026FF?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10 and 11" />
+  <img src="https://img.shields.io/badge/NO-TELEMETRY-00E5FF?style=flat-square" alt="No telemetry" />
+  <img src="https://img.shields.io/badge/DDC%2FCI-HARDWARE-A855F7?style=flat-square" alt="DDC/CI hardware control" />
+</p>
+
+---
+
+## `06 // CONNECT`
+
+<p>
+  <a href="https://github.com/abirstudio"><img src="https://img.shields.io/badge/GitHub-abirstudio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.facebook.com/abirhasan.gd"><img src="https://img.shields.io/badge/Facebook-abirhasan.gd-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.instagram.com/abir_hasan_a/"><img src="https://img.shields.io/badge/Instagram-abir__hasan__a-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://api.whatsapp.com/send?phone=8801618730126"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</p>
+
+<p align="center"><sub><em>Best place for code: GitHub. For design work: WhatsApp.</em></sub></p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=B026FF&height=120&section=footer" alt="" width="100%" />
+</p>
+
+<p align="center"><sub><code>while (!done) { build(); }</code></sub></p>
+
+<p align="center"><sub>Abir Hasan · <a href="https://www.gitskins.com/readme-generator?template=community-cyberpunk-purple-mlgp">Cyberpunk purple</a> template by <a href="https://www.gitskins.com/creators/GeneralKaos666">@GeneralKaos666</a> · customized for Abir Studio</sub></p>

@@ -2,16 +2,16 @@
 
 # Abir Hasan
 
-### Indie Windows & Android Developer
+### Indie Windows & Android Developer · UI/UX & Graphic Designer
 
-Also known as **AbirBuilds**.
+Also known as **Abir Studio**.
 
 I build small, fast, native apps that respect the user.
 
 No ads. No bloat. No telemetry.
 
-[![MonitorDeck](https://img.shields.io/badge/MonitorDeck-Download-7C6CF6?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/abirhassanBD/MonitorDeck/releases/latest)
-[![GitHub](https://img.shields.io/badge/GitHub-abirhassanBD-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abirhassanBD)
+[![MonitorDeck](https://img.shields.io/badge/MonitorDeck-Download-7C6CF6?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/abirstudio/MonitorDeck/releases/latest)
+[![GitHub](https://img.shields.io/badge/GitHub-abirstudio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abirstudio)
 
 </div>
 
@@ -19,13 +19,13 @@ No ads. No bloat. No telemetry.
 
 ## About me
 
-I am an independent developer focused on **Windows** and **Android**.
+I am an independent developer and designer focused on **Windows**, **Android**, **UI/UX** and **graphic design**.
 
-I like working close to the hardware: display protocols, system APIs, performance, and clean interfaces that feel native. Most of my projects start because I wanted a tool that did not exist yet.
+I like working close to the hardware: display protocols, system APIs, performance, and clean interfaces that feel native. Most of my projects start because I wanted a tool that did not exist yet. On the design side, I care about clear layout, strong typography and visuals that feel intentional.
 
-- Building **[MonitorDeck](https://github.com/abirhassanBD/MonitorDeck)** — hardware monitor control for Windows.
-- Interested in **Win32, DDC/CI, desktop UX and Android tooling**.
-- Open to feedback, bug reports and collaboration.
+- Building **[MonitorDeck](https://github.com/abirstudio/MonitorDeck)** — hardware monitor control for Windows.
+- Interested in **Win32, DDC/CI, desktop UX, Android tooling and brand design**.
+- Open to UI/UX, graphic design and app projects.
 
 ## Tech
 
@@ -41,6 +41,12 @@ I like working close to the hardware: display protocols, system APIs, performanc
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+**Design**
+
+![UI/UX](https://img.shields.io/badge/UI%2FUX-7C6CF6?style=flat-square)
+![Graphic Design](https://img.shields.io/badge/Graphic_Design-E4405F?style=flat-square)
+![Branding](https://img.shields.io/badge/Branding-F59E0B?style=flat-square)
 
 **Tools**
 
@@ -63,13 +69,13 @@ A lightweight Windows dashboard for real monitor control over DDC/CI.
 
 **Stack:** C# · .NET 9 · WPF · Win32 · DDC/CI
 
-[Download for Windows](https://github.com/abirhassanBD/MonitorDeck/releases/latest) · [Install guide](https://github.com/abirhassanBD/MonitorDeck/blob/main/INSTALL.md) · [Source](https://github.com/abirhassanBD/MonitorDeck)
+[Download for Windows](https://github.com/abirstudio/MonitorDeck/releases/latest) · [Install guide](https://github.com/abirstudio/MonitorDeck/blob/main/INSTALL.md) · [Source](https://github.com/abirstudio/MonitorDeck)
 
-![MonitorDeck dashboard](https://raw.githubusercontent.com/abirhassanBD/MonitorDeck/main/docs/screenshots/overview.png)
+![MonitorDeck dashboard](https://raw.githubusercontent.com/abirstudio/MonitorDeck/main/docs/screenshots/overview.png)
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-abirhassanBD-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abirhassanBD)
+[![GitHub](https://img.shields.io/badge/GitHub-abirstudio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/abirstudio)
 [![Facebook](https://img.shields.io/badge/Facebook-abirhasan.gd-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/abirhasan.gd)
 [![Instagram](https://img.shields.io/badge/Instagram-abir__hasan__a-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/abir_hasan_a/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Message-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=8801618730126)
@@ -78,6 +84,6 @@ A lightweight Windows dashboard for real monitor control over DDC/CI.
 
 <div align="center">
 
-**Built with care. Shipped small.**
+**Design. Code. Ship.**
 
 </div>

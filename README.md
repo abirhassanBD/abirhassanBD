@@ -1,6 +1,10 @@
 <!---->
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/abirstudio/abirstudio/main/avatar.png" width="150" alt="Abir Hasan - Abir Studio" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=900&color=B026FF&center=true&vcenter=true&width=700&lines=Hi!+I%27m+Abir+Studio+%F0%9F%91%8B;Indie+Windows+%26+Android+Developer;UI%2FUX+%26+Graphic+Designer" alt="Abir Studio - indie Windows and Android developer, UI/UX and graphic designer" />
 </p>
 
@@ -54,9 +58,9 @@ status : MonitorDeck 1.0.0 · open source · MIT
 
 ### `// DESIGN`
 
-![UI/UX](https://img.shields.io/badge/UI%2FUX-B026FF?style=for-the-badge&logo=figma&logoColor=white)
-![Graphic Design](https://img.shields.io/badge/GRAPHIC%20DESIGN-FF2E97?style=for-the-badge&logo=adobephotoshop&logoColor=black)
-![Branding](https://img.shields.io/badge/BRANDING-00E5FF?style=for-the-badge&logo=statuspage&logoColor=black)
+![UI/UX](https://img.shields.io/badge/UI%2FUX-B026FF?style=for-the-badge)
+![Graphic Design](https://img.shields.io/badge/GRAPHIC%20DESIGN-FF2E97?style=for-the-badge)
+![Branding](https://img.shields.io/badge/BRANDING-00E5FF?style=for-the-badge)
 
 ### `// TOOLS_PLATFORMS`
 

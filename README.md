@@ -136,7 +136,7 @@ Hardware monitor control for Windows, built with C# and WPF.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=B026FF&height=120&section=footer" alt="" width="100%" />
+  <a href="https://github.com/abirstudio"><img src="https://img.shields.io/badge/ABIR%20STUDIO-B026FF?style=for-the-badge&logo=github&logoColor=white" alt="Abir Studio" /></a>
 </p>
 
 <p align="center"><sub><code>while (!done) { build(); }</code></sub></p>
